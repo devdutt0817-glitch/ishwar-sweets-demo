@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.devdutt0817_glitch.twa",
+        "sha256_cert_fingerprints": ["D5:71:33:F7:74:97:29:73:8C:A5:55:DB:B6:DA:F1:B1:CD:F3:14:A2:37:0A:0C:AE:00:AE:66:48:D1:C9:14:82"]
+      }
+    }]
