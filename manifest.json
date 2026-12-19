@@ -1,0 +1,23 @@
+{
+  "name": "Ishwar Sweets — Vikaspuri",
+  "short_name": "Ishwar Sweets",
+  "description": "Order fresh mithai, chaat & snacks from Ishwar Sweets, Vikaspuri.",
+  "start_url": "/ishwar-sweets-demo/",
+  "scope": "/ishwar-sweets-demo/",
+  "display": "standalone",
+  "background_color": "#fff8f0",
+  "theme_color": "#b91c1c",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3132/3132693.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3132/3132693.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
