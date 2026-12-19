@@ -1,5 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#b91c1c">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -11,6 +13,11 @@
     .no-scrollbar::-webkit-scrollbar { display: none; }
   </style>
 </head>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js');
+  }
+</script>
 <body class="max-w-md mx-auto bg-white min-h-screen shadow-2xl relative pb-24">
 
   <!-- Top Header -->
