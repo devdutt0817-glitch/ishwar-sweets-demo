@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Happy Birthday Papa 🎂</title>
+  <meta name="description" content="Papa ke liye ek chhota sa surprise." />
+  <meta property="og:title" content="Papa ke liye ek chhota sa surprise 🎂" />
+  <meta property="og:description" content="Tap karke kholiye" />
+  <meta name="theme-color" content="#12041f" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cinzel+Decorative:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="locked">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="clay" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#d9742b" />
+        <stop offset="1" stop-color="#7a2e0e" />
+      </linearGradient>
+      <radialGradient id="glowG">
+        <stop offset="0" stop-color="#ffd166" stop-opacity=".55" />
+        <stop offset=".5" stop-color="#ff9f1c" stop-opacity=".18" />
+        <stop offset="1" stop-color="#ff9f1c" stop-opacity="0" />
+      </radialGradient>
+      <linearGradient id="flameG" x1="0" y1="1" x2="0" y2="0">
+        <stop offset="0" stop-color="#ff7b00" />
+        <stop offset=".6" stop-color="#ffc14d" />
+        <stop offset="1" stop-color="#fff3b0" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <div id="slides" aria-hidden="true"></div>
+  <div id="veil" aria-hidden="true"></div>
+  <div class="lanterns" id="lanterns" aria-hidden="true"></div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <section id="gate">
+    <div class="gate-diya" id="gateDiya"></div>
+    <p class="gate-small" id="gateTo"></p>
+    <h1 class="gate-title">Aapke liye ek chhota sa surprise</h1>
+    <button id="openBtn" class="open-btn" type="button">🪔 Tap karke kholiye</button>
+  </section>
+
+  <main id="stage" hidden>
+    <header class="head">
+      <p class="dear" id="dear"></p>
+      <h2 class="title" id="title"></h2>
+      <p class="subtitle" id="subtitle"></p>
+    </header>
+
+    <section class="card" id="card">
+      <div id="typed"></div>
+      <p class="sign" id="sign"></p>
+    </section>
+
+    <div class="foot">
+      <p class="hint" id="hint"></p>
+      <button id="replayBtn" class="replay" type="button" hidden>↻ Dobara dekho</button>
+    </div>
+  </main>
+
+  <div class="diyas" id="diyas" aria-hidden="true"></div>
+
+  <button id="muteBtn" class="mute" type="button" aria-label="Music on/off" hidden>🔊</button>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
